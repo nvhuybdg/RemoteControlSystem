@@ -1,0 +1,20 @@
+ 
+# Python
+backend/remote_control_api/.venv/
+backend/remote_control_api/__pycache__/
+backend/remote_control_api/*.pyc
+
+# .NET
+**/bin/
+**/obj/
+
+# Node
+node_modules/
+dist/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
